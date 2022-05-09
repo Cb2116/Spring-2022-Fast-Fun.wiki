@@ -36,4 +36,4 @@ In our first user test, we got these questions:
 
 So I adjusted the game scene again, added a part for users to test samples, and added some prompts on how to play the game. After improvements, our final version still had a problem: the target of the attack was not clear enough. We feel that this issue can be used to replace all obstructions in the scene with attackable objects when there is more time in the future!
 
-<a href=""><img src="https://github.com/Cb2116/Spring-2022-Fast-Fun/blob/main/images/%E6%88%AA%E5%B1%8F2022-05-09%2001.02.48.png"></a>
+<a href="https://drive.google.com/file/d/1fjJ0t34Hrprxl2Pt6mr7cGo1bqk0q7Ut/view?usp=sharing"><img src="https://github.com/Cb2116/Spring-2022-Fast-Fun/blob/main/images/%E6%88%AA%E5%B1%8F2022-05-09%2002.07.00.png"></a>
