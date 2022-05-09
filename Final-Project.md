@@ -1,10 +1,18 @@
-# Unity Game
+# [Unity Game](https://chengbo.itch.io/disco-universe-adventure)
 
 In this game, the character keeps running forward. You just need to jump, squat, and shoot to avoid the claws on your way till you reach the finish line! The game will record the time you used. Let’s see how fast you can get to the finish line!!
+
+<a href="https://drive.google.com/file/d/1bLNpqEGoKkTT3rNqHR_KR5LHGYZ2HujP/view?usp=sharing"><img src="https://github.com/Cb2116/Spring-2022-Fast-Fun/blob/main/images/cover.png"></a>
 
 # Physical Controller
 
 I used a pressure sensor/Force Sensing Resistor (FSR) and a pair of gloves. These kitchen gloves are big enough so they are suitable for everyone. And it has a good thickness, which makes it easier to beat. The most important, the gloves have a two-layer surface, so I could easily insert the wires under the surface, keeping the look clean! I embedded the sensor into the glove and sewed a heart-shaped rough cloth on the surface to increase the receiving surface. When you clap, its value will increase, then it will output "A". Combined with Keyboard.h, the player in the game will also launch electro-optical attacks.
+
+![](https://github.com/Cb2116/Spring-2022-Fast-Fun/blob/main/images/IMG_6298.heic )
+
+<a href="https://drive.google.com/file/d/1OmEAeABqPKNpoGn-JBmz61uhH9sY2od4/view?usp=sharing"><img src="https://github.com/Cb2116/Spring-2022-Fast-Fun/blob/main/images/IMG_6299.heic"></a>
+
+<a href="https://drive.google.com/file/d/1o9Zk_Ik9S7k_VVYJN_H_J0oGyBRguxjN/view?usp=sharing"><img src="https://github.com/Cb2116/Spring-2022-Fast-Fun/blob/main/images/IMG_6303.heic"></a>
 
 # Iterations
 
