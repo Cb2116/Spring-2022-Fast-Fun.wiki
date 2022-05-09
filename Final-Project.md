@@ -30,9 +30,9 @@ In our first user test, we got these questions:
 2. Attacking and squatting are not too important as everything can be jumped over.
 3. Not sure how to operate the game.
 
-<a href="https://drive.google.com/file/d/1tauLOqEONOO68SmfsvR8rcWyXIZEvlKj/view?usp=sharing"><img src="https://github.com/Cb2116/Spring-2022-Fast-Fun/blob/main/images/%E6%88%AA%E5%B1%8F2022-05-09%2001.01.51.png"></a>
+<a href="https://drive.google.com/file/d/1tauLOqEONOO68SmfsvR8rcWyXIZEvlKj/view?usp=sharing"><img src="https://github.com/Cb2116/Spring-2022-Fast-Fun/blob/main/images/%E6%88%AA%E5%B1%8F2022-05-09%2001.35.33.png"></a>
 
-<a href="https://drive.google.com/file/d/16qLY_cctVeJvz50C8apeXgXApLXie5_o/view?usp=sharing"><img src="https://github.com/Cb2116/Spring-2022-Fast-Fun/blob/main/images/%E6%88%AA%E5%B1%8F2022-05-09%2001.02.48.png"></a>
+<a href="https://drive.google.com/file/d/16qLY_cctVeJvz50C8apeXgXApLXie5_o/view?usp=sharing"><img src="https://github.com/Cb2116/Spring-2022-Fast-Fun/blob/main/images/%E6%88%AA%E5%B1%8F2022-05-09%2001.36.46.png"></a>
 
 So I adjusted the game scene again, added a part for users to test samples, and added some prompts on how to play the game. After improvements, our final version still had a problem: the target of the attack was not clear enough. We feel that this issue can be used to replace all obstructions in the scene with attackable objects when there is more time in the future!
 
